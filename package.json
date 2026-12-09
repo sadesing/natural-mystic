@@ -1,0 +1,17 @@
+{
+  "name": "natural-mystic-site",
+  "version": "1.0.0",
+  "description": "Natural Mystic homepage",
+  "scripts": {
+    "build:tailwind": "tailwindcss -i src/styles/tailwind.css -o assets/css/tailwind.css --minify",
+    "build:scss": "sass src/styles/components.scss assets/css/components.css --style=compressed --no-source-map",
+    "build": "npm run build:tailwind && npm run build:scss",
+    "dev": "tailwindcss -i src/styles/tailwind.css -o assets/css/tailwind.css --watch & sass --watch src/styles/components.scss assets/css/components.css --no-source-map"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "sass": "^1.109.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

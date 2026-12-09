@@ -1,0 +1,21 @@
+// Self-hosted fonts (paths are relative to assets/css/components.css)
+@font-face {
+  font-family: "Barlow Condensed";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/barlow-condensed-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/barlow-condensed-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lilita One";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/lilita-one-400.woff2") format("woff2");
+}

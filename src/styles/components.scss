@@ -1,0 +1,12 @@
+// Components that are easier to read here than as Tailwind classes:
+// fonts, the shrinking nav, the scrolling banner, and the small animations.
+// Build: npm run build  ->  assets/css/components.css
+
+@use "fonts";
+@use "base";
+@use "nav";
+@use "hero";
+@use "banner";
+@use "menu";
+@use "waves";
+@use "footer";

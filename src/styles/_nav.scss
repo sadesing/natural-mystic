@@ -1,0 +1,81 @@
+@use "tokens" as *;
+
+// Nav and logo sizes, at the top of the page (full) and once scrolled (min).
+// The hero reads --nav-full too, so these live on :root.
+:root {
+  --nav-full: round(clamp(78px, 7vw, 104px), 1px);
+  --nav-min: 64px;
+  --logo-full: clamp(150px, 15.5vw, 240px);
+  --logo-min: 56px;
+
+  @media #{$phone} {
+    --nav-full: 100px;
+    --nav-min: 58px;
+    --logo-full: 74px;
+    --logo-min: 46px;
+  }
+}
+
+// Sticky nav that shrinks as you scroll.
+// main.js sets --p from 0 (top of page) to 1 (scrolled), and the height in whole pixels.
+.site-nav {
+  --p: 0;
+  height: var(--nav-full);
+  transform: translateZ(0); // keeps the bottom border crisp while the height changes
+  backface-visibility: hidden;
+}
+
+.site-nav__brand {
+  position: relative;
+  z-index: 2;
+  display: block;
+  align-self: start;
+  height: 100%;
+  width: calc(var(--logo-full) - (var(--logo-full) - var(--logo-min)) * var(--p));
+  margin-top: calc(6px - 2px * var(--p)); // logo hangs over the video
+
+  img {
+    width: 100%;
+    filter: drop-shadow(0 3px 8px rgb(0 0 0 / 0.2));
+  }
+
+  @media #{$phone} {
+    align-self: center;
+    height: auto;
+    margin-top: 0;
+  }
+}
+
+// Text links with a thin underline that grows on hover
+.nav-link {
+  position: relative;
+  padding: 6px 2px;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto -4px -5px;
+    height: 2px;
+    border-radius: 2px;
+    background: $charcoal;
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+
+    @media #{$phone} {
+      bottom: -2px;
+    }
+  }
+
+  &:hover::after {
+    transform: scaleX(1);
+  }
+
+  svg {
+    transition: transform 0.25s ease;
+  }
+
+  &:hover svg,
+  &:focus-visible svg {
+    transform: scale(1.15);
+  }
+}

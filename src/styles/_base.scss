@@ -1,0 +1,17 @@
+@use "tokens" as *;
+
+:where(a, button):focus-visible {
+  outline: 3px solid $gold;
+  outline-offset: 4px;
+}
+
+// Respect "reduce motion": animations and transitions finish instantly
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

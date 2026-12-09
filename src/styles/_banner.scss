@@ -1,0 +1,15 @@
+// Slow scrolling banner. The phrase list is written once in the HTML;
+// main.js copies it so the loop is seamless.
+.banner__track {
+  animation: banner-scroll 60s linear infinite;
+}
+
+.banner__phrase {
+  padding: 0 3vw;
+}
+
+@keyframes banner-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}

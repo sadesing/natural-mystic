@@ -1,0 +1,32 @@
+/*
+  Tailwind entry file.
+  Build: npm run build (or npm run dev to watch while editing).
+  Output: assets/css/tailwind.css
+*/
+@import "tailwindcss";
+
+/* Only scan the page markup and scripts, not node_modules or built files */
+@source "../../*.html";
+@source "../../assets/js";
+
+@theme {
+  /* Brand palette */
+  --color-oat: #f3eddb;
+  --color-green: #315b43;
+  --color-hibiscus: #963b49;
+  --color-hibiscus-dark: #7f303d;
+  --color-gold: #efc34a;
+  --color-charcoal: #292923;
+  --color-muted: #5c5a51; /* small helper text on oat, passes 4.5:1 */
+  --color-player: #121212; /* Spotify dark theme */
+  --color-player-dim: #b3b3b3;
+
+  /* Fonts (files live in assets/fonts, declared in components.scss) */
+  --font-display: "Lilita One", Impact, sans-serif; /* titles and headings only */
+  --font-sans: "Barlow Condensed", "Arial Narrow", sans-serif; /* everything else */
+  --font-ui: Arial, sans-serif; /* Spotify stand-in only */
+
+  /* Breakpoints: phones are the default, sm = tablet and up, md = wide footer */
+  --breakpoint-sm: 651px;
+  --breakpoint-md: 801px;
+}

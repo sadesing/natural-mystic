@@ -1,0 +1,14 @@
+// Wavy top and bottom edges of the green playlist section
+.wave {
+  display: block;
+  width: 100%;
+  height: clamp(50px, 8vw, 120px);
+}
+
+.wave--top {
+  margin-bottom: -2px;
+}
+
+.wave--bottom {
+  margin-top: -2px;
+}

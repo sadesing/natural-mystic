@@ -1,0 +1,15 @@
+// Brand tokens for the SCSS side. Keep these in sync with @theme in tailwind.css.
+$oat: #f3eddb;
+$green: #315b43;
+$hibiscus: #963b49;
+$gold: #efc34a;
+$charcoal: #292923;
+
+$font-display: "Lilita One", Impact, sans-serif;
+$font-sans: "Barlow Condensed", "Arial Narrow", sans-serif;
+
+// Same breakpoint as Tailwind's sm (651px). Phones are everything below it.
+$phone: "(max-width: 650px)";
+$tablet-up: "(min-width: 651px)";
+
+$ease-bounce: cubic-bezier(0.34, 1.4, 0.64, 1);

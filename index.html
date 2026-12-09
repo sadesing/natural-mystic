@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natural Mystic | Street corn and natural drinks in Simpson Bay, Sint Maarten</title>
+  <meta name="description" content="Street corn, loaded potatoes, natural juices and Seamoss by Joy. Find us on the Simpson Bay strip, in front of Captain Rib Shack.">
+  <!-- Preview only: keeps search engines out until the owner signs off. Delete before launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/img/logo.webp" type="image/webp">
+  <link rel="preload" href="assets/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lilita-one-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="bg-oat leading-[normal] text-charcoal">
+
+  <!-- Nav: two links each side of the logo -->
+  <header id="site-nav" class="site-nav sticky top-0 z-50 grid grid-cols-[1fr_auto_1fr] grid-rows-[100%] items-center border-b-[1.5px] border-charcoal bg-oat px-2 sm:px-[4vw]">
+    <nav aria-label="Main" class="flex h-full items-center justify-around pr-2.5 sm:justify-end sm:gap-[clamp(32px,4.6vw,72px)] sm:pr-[clamp(28px,4vw,64px)]">
+      <a class="nav-link text-[13px] font-semibold uppercase tracking-[.05em] sm:text-[clamp(15px,1.4vw,21px)] sm:tracking-[.12em]" href="#menu">Menu</a>
+      <a class="nav-link text-[13px] font-semibold uppercase tracking-[.05em] sm:text-[clamp(15px,1.4vw,21px)] sm:tracking-[.12em]" href="our-story.html">Our story</a>
+    </nav>
+
+    <a class="site-nav__brand" href="index.html" aria-label="Natural Mystic home">
+      <img src="assets/img/logo.webp" alt="Natural Mystic, Get It Fresh" width="560" height="560">
+    </a>
+
+    <nav aria-label="More" class="flex h-full items-center justify-around pl-2.5 sm:justify-start sm:gap-[clamp(32px,4.6vw,72px)] sm:pl-[clamp(28px,4vw,64px)]">
+      <a class="nav-link text-[13px] font-semibold uppercase tracking-[.05em] sm:text-[clamp(15px,1.4vw,21px)] sm:tracking-[.12em]" href="find-us.html">Find us</a>
+      <a class="nav-link inline-flex items-center gap-[.45em] text-[13px] font-semibold uppercase tracking-[.05em] sm:text-[clamp(15px,1.4vw,21px)] sm:tracking-[.12em]"
+         href="https://www.instagram.com/naturalmystic_2025/" target="_blank" rel="noopener" aria-label="Natural Mystic on Instagram">
+        <svg class="w-[1.15em] text-hibiscus" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>
+        <span class="hidden sm:inline">Instagram</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero video. Swap the file in assets/video when the landscape shoot is ready. -->
+    <div class="hero relative overflow-hidden bg-black">
+      <video id="hero-video" class="hero__video block size-full object-cover" src="assets/video/hero-grill.mp4"
+             autoplay muted loop playsinline preload="metadata" aria-label="Corn being brushed with sauce on the grill"></video>
+    </div>
+
+    <!-- Scrolling banner -->
+    <div class="flex min-h-[clamp(40px,3.3vw,52px)] items-center overflow-hidden bg-green text-oat">
+      <p class="sr-only">Good food. Fresh ingredients. Island flavor.</p>
+      <div id="banner-track" class="banner__track flex w-max flex-none" aria-hidden="true">
+        <div class="flex flex-none items-center whitespace-nowrap text-[clamp(14px,1.3vw,20px)] uppercase tracking-[.28em]">
+          <span class="banner__phrase">Good food. Fresh ingredients. Island flavor.</span>
+          <span class="banner__phrase">Good food. Fresh ingredients. Island flavor.</span>
+          <span class="banner__phrase">Good food. Fresh ingredients. Island flavor.</span>
+          <span class="banner__phrase">Good food. Fresh ingredients. Island flavor.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu highlights -->
+    <section id="menu" aria-labelledby="menu-heading" class="px-[5vw] py-[clamp(56px,7vw,110px)] pb-[clamp(56px,7vw,100px)] text-center">
+      <h2 id="menu-heading" data-reveal class="relative z-0 mb-[clamp(36px,5vw,72px)] font-display text-[clamp(44px,5.4vw,80px)] leading-none tracking-[.01em] text-green">
+        What's on
+        <span class="relative inline-block text-hibiscus">the menu<svg class="scribble" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M5,15 C48,9 102,6 160,7 C205,8 252,9 295,6 C297,8 296,11 293,12 C250,15 206,14 160,14 C110,14 60,17 14,22 C8,23 3,21 3,18 C3,16 4,15 5,15 Z"/><path d="M40,20 C95,16 160,16 230,17 C246,17 262,18 270,19 C262,21 248,21 230,21 C170,20 110,21 52,23 C45,23 41,22 40,20 Z" opacity=".75"/></svg></span>
+      </h2>
+
+      <div class="picks -mx-[5vw] flex snap-x snap-mandatory scroll-pl-[6vw] gap-[18px] overflow-x-auto px-[6vw] pt-1.5 pb-5 sm:mx-auto sm:grid sm:max-w-[1280px] sm:items-start sm:gap-[clamp(18px,2.6vw,44px)] sm:overflow-visible sm:p-0">
+        <a class="pick flex flex-[0_0_40%] snap-start flex-col items-center" href="menu.html#corn">
+          <span class="pick__pic pick__pic--corn relative block aspect-square w-full"><img src="assets/img/street-corn.webp" alt="Street corn"></span>
+          <span class="pick__name mt-3.5 text-base font-semibold uppercase leading-[1.1] tracking-[.14em] sm:mt-[18px] sm:text-[clamp(17px,1.45vw,22px)] sm:tracking-[.12em]">Street corn</span>
+        </a>
+        <a class="pick flex flex-[0_0_40%] snap-start flex-col items-center" href="menu.html#potatoes">
+          <span class="pick__pic pick__pic--potato relative block aspect-square w-full"><img src="assets/img/loaded-potatoes.webp" alt="Loaded potatoes"></span>
+          <span class="pick__name mt-3.5 text-base font-semibold uppercase leading-[1.1] tracking-[.14em] sm:mt-[18px] sm:text-[clamp(17px,1.45vw,22px)] sm:tracking-[.12em]">Loaded potatoes</span>
+        </a>
+        <a class="pick flex flex-[0_0_40%] snap-start flex-col items-center" href="menu.html#juices">
+          <span class="pick__pic pick__pic--juices relative block aspect-square w-full"><img src="assets/img/natural-juices.webp" alt="Natural juices"></span>
+          <span class="pick__name mt-3.5 text-base font-semibold uppercase leading-[1.1] tracking-[.14em] sm:mt-[18px] sm:text-[clamp(17px,1.45vw,22px)] sm:tracking-[.12em]">Natural juices</span>
+        </a>
+        <a class="pick flex flex-[0_0_40%] snap-start flex-col items-center" href="menu.html#seamoss">
+          <span class="pick__pic pick__pic--seamoss relative block aspect-square w-full"><img src="assets/img/seamoss-by-joy.webp" alt="Seamoss by Joy"></span>
+          <span class="pick__name mt-3.5 text-base font-semibold uppercase leading-[1.1] tracking-[.14em] sm:mt-[18px] sm:text-[clamp(17px,1.45vw,22px)] sm:tracking-[.12em]">Seamoss<small class="mt-1.5 block text-[.68em] leading-[1.2] tracking-[.18em] text-[#4a4a42]">by Joy</small></span>
+        </a>
+        <a class="pick flex flex-[0_0_40%] snap-start flex-col items-center" href="menu.html#baked-goods">
+          <span class="pick__pic pick__pic--baked relative block aspect-square w-full"><img src="assets/img/baked-goods.webp" alt="Baked goods"></span>
+          <span class="pick__name mt-3.5 text-base font-semibold uppercase leading-[1.1] tracking-[.14em] sm:mt-[18px] sm:text-[clamp(17px,1.45vw,22px)] sm:tracking-[.12em]">Baked goods</span>
+        </a>
+      </div>
+      <p class="mt-1.5 mb-3 text-xs uppercase leading-none tracking-[.24em] text-muted sm:hidden" aria-hidden="true">Swipe to see more</p>
+
+      <a class="mt-[clamp(40px,5vw,64px)] inline-block rounded-full bg-hibiscus px-[30px] py-4 text-[clamp(15px,1.2vw,18px)] font-semibold uppercase leading-none tracking-[.2em] text-oat transition-colors hover:bg-hibiscus-dark" href="menu.html">See the full menu</a>
+    </section>
+
+    <!-- Playlist. Replace the stand-in player with the Spotify embed (add &theme=0 for the dark look). -->
+    <section aria-labelledby="playlist-heading" class="text-oat">
+      <svg class="wave wave--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,120 L0,70 C240,10 420,0 720,40 C1020,80 1200,20 1440,50 L1440,120 Z" fill="#315B43"/></svg>
+      <div class="bg-green px-[5vw] pt-[clamp(24px,4vw,56px)] pb-[clamp(40px,5vw,72px)] text-center">
+        <h2 id="playlist-heading" class="font-display text-[clamp(40px,4.6vw,68px)] leading-none">Love the vibes? <span class="text-gold">Press play.</span></h2>
+        <p class="mt-4 mb-[clamp(28px,3.5vw,48px)] text-[clamp(14px,1.1vw,17px)] uppercase leading-none tracking-[.2em]">The official Natural Mystic playlist</p>
+
+        <div class="mx-auto max-w-[1000px] rounded-[18px] bg-player p-[clamp(16px,2vw,28px)] text-left font-ui text-white shadow-[0_30px_60px_-30px_#000c]" role="img" aria-label="Spotify playlist preview">
+          <div class="flex items-center gap-[18px]">
+            <div class="grid aspect-square w-[clamp(64px,7vw,96px)] flex-none place-items-center rounded-[10px] bg-oat"><img class="w-[84%]" src="assets/img/logo.webp" alt=""></div>
+            <div class="flex flex-1 flex-col gap-1">
+              <small class="text-[10px] tracking-[.1em] text-player-dim">PLAYLIST</small>
+              <strong class="text-[clamp(16px,1.6vw,22px)]">Natural Mystic: At the Stand</strong>
+              <span class="text-[13px] text-player-dim">Soca, dancehall and reggae</span>
+            </div>
+            <span class="grid size-11 flex-none place-items-center rounded-full bg-white text-player sm:size-[52px]"><svg class="w-[22px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          </div>
+          <ol class="mt-[18px] grid text-[13px] sm:grid-cols-2 sm:gap-x-7">
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">1</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">3:42</span></li>
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">2</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">4:05</span></li>
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">3</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">3:18</span></li>
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">4</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">3:57</span></li>
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">5</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">4:21</span></li>
+            <li class="flex items-center gap-3 rounded-md px-2 py-[9px] hover:bg-white/10"><span class="w-3.5 text-right text-player-dim">6</span><span class="flex flex-1 flex-col"><b class="font-semibold">Track title</b><span class="text-[12px] text-player-dim">Artist</span></span><span class="text-player-dim">3:36</span></li>
+          </ol>
+        </div>
+        <p class="mt-3.5 font-ui text-[11px] leading-[1.3] italic opacity-85">Preview only. The real Spotify player goes here once the playlist is ready.</p>
+      </div>
+      <svg class="wave wave--bottom bg-hibiscus" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L0,60 C260,110 480,120 760,80 C1040,40 1220,110 1440,70 L1440,0 Z" fill="#315B43"/></svg>
+    </section>
+  </main>
+
+  <footer data-reveal class="bg-hibiscus px-[5vw] pt-[clamp(40px,5vw,72px)] pb-7 text-center text-oat sm:text-left">
+    <div class="mx-auto grid max-w-[1180px] grid-cols-1 items-start justify-items-center gap-[30px] sm:grid-cols-2 sm:justify-items-stretch sm:gap-[clamp(28px,4vw,56px)] md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div class="sm:col-span-2 md:col-span-1">
+        <img class="footer-logo mx-auto w-24 sm:mx-0 sm:w-[clamp(110px,10vw,140px)]" src="assets/img/logo.webp" alt="Natural Mystic, Get It Fresh" width="560" height="560">
+      </div>
+      <div>
+        <h3 class="mb-2 font-display text-[clamp(22px,2vw,28px)] leading-none sm:mb-3.5">Find us</h3>
+        <p class="text-[clamp(16px,1.25vw,18px)] leading-[1.55] tracking-[.06em] sm:leading-[1.6]">In front of Captain Rib Shack<br>Simpson Bay, Sint Maarten</p>
+      </div>
+      <div>
+        <h3 class="mb-2 font-display text-[clamp(22px,2vw,28px)] leading-none sm:mb-3.5">Hours</h3>
+        <p class="text-[clamp(16px,1.25vw,18px)] leading-[1.55] tracking-[.06em] sm:leading-[1.6]">Thursday to Sunday<br>5 PM to 11 PM</p>
+      </div>
+      <div>
+        <h3 class="mb-2 font-display text-[clamp(22px,2vw,28px)] leading-none sm:mb-3.5">Say hi</h3>
+        <p class="text-[clamp(16px,1.25vw,18px)] leading-[1.55] tracking-[.06em] sm:leading-[1.6]">
+          <a class="underline decoration-oat/40 underline-offset-4 hover:decoration-oat" href="tel:+17215868680">+1 721-586-8680</a><br>
+          <a class="inline-flex items-center gap-2 underline decoration-oat/40 underline-offset-4 hover:decoration-oat" href="https://www.instagram.com/naturalmystic_2025/" target="_blank" rel="noopener"><svg class="w-[18px]" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>@naturalmystic_2025</a>
+        </p>
+      </div>
+    </div>
+    <div class="mx-auto mt-[34px] flex max-w-[1180px] justify-center border-t border-oat/33 pt-[18px] text-sm uppercase leading-none tracking-[.14em] sm:mt-[clamp(36px,4vw,56px)] sm:justify-between">
+      <span>© 2026 Natural Mystic</span>
+    </div>
+  </footer>
+
+</body>
+</html>
