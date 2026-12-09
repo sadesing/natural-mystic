@@ -44,28 +44,36 @@ function setupReveal() {
     items.forEach((el) => el.classList.add("is-visible"));
     return;
   }
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const target = entry.target;
-          observer.unobserve(target);
-          // If the element is already on screen when observe() starts (common on
-          // mobile, where the hero takes up less of the viewport), this callback
-          // fires before the first paint and the hidden -> visible transition
-          // never gets a frame to render, so it just pops in instead of drawing.
-          // Forcing a paint first guarantees the transition actually plays.
-          requestAnimationFrame(() => requestAnimationFrame(() => target.classList.add("is-visible")));
-        }
-      });
-    },
-    // Negative bottom margin shrinks the trigger zone to the top ~80% of the
-    // viewport, so content that's already technically on screen at load (common
-    // on mobile, where the hero takes up less relative height) still waits for
-    // an actual scroll toward it instead of firing immediately on page load.
+
+  const reveal = (target, observer) => {
+    observer.unobserve(target);
+    // If the element is already on screen when observe() starts (common on
+    // mobile, where the hero takes up less of the viewport), this callback
+    // fires before the first paint and the hidden -> visible transition
+    // never gets a frame to render, so it just pops in instead of drawing.
+    // Forcing a paint first guarantees the transition actually plays.
+    requestAnimationFrame(() => requestAnimationFrame(() => target.classList.add("is-visible")));
+  };
+
+  // Most [data-reveal] elements (e.g. the footer logo) are always well below
+  // the fold, so a plain visibility check is enough.
+  const standard = new IntersectionObserver(
+    (entries) => entries.forEach((entry) => entry.isIntersecting && reveal(entry.target, standard)),
+    { threshold: 0.35 }
+  );
+
+  // The menu heading can already be on screen at load on mobile (the hero
+  // takes up less relative height there), so it needs a shrunk trigger zone
+  // to wait for a genuine scroll instead of firing immediately. Don't reuse
+  // this for elements near the bottom of the page (like the footer): once
+  // the page hits max scroll, a short element may never reach high enough to
+  // cross a shrunk-bottom zone, so it would never reveal at all.
+  const delayed = new IntersectionObserver(
+    (entries) => entries.forEach((entry) => entry.isIntersecting && reveal(entry.target, delayed)),
     { threshold: 0.35, rootMargin: "0px 0px -20% 0px" }
   );
-  items.forEach((el) => observer.observe(el));
+
+  items.forEach((el) => (el.id === "menu-heading" ? delayed : standard).observe(el));
 }
 
 // 4. Hero video plays a little slower for a calmer feel.
