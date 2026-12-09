@@ -1,6 +1,6 @@
 # Natural Mystic website
 
-Homepage for Natural Mystic, street corn and natural drinks on the Simpson Bay strip, in front of Captain Rib Shack, Sint Maarten.
+Homepage for Natural Mystic, street corn and natural drinks in SXM.
 
 ## Folder layout
 
