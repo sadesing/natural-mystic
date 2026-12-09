@@ -37,7 +37,7 @@
   align-self: start;
   height: 100%;
   width: calc(var(--logo-full) - (var(--logo-full) - var(--logo-min)) * var(--p));
-  margin-top: calc(6px - 2px * var(--p)); // logo hangs over the video
+  margin-top: calc(6px - 2px * var(--p)); // logo hangs over the hero
 
   img {
     width: 100%;

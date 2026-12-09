@@ -76,17 +76,6 @@ function setupReveal() {
   items.forEach((el) => (el.id === "menu-heading" ? delayed : standard).observe(el));
 }
 
-// 4. Hero video plays a little slower for a calmer feel.
-//    Set to 1 once the slowed landscape edit is in.
-function setupHeroVideo() {
-  const video = document.getElementById("hero-video");
-  if (!video) return;
-  video.defaultPlaybackRate = 0.75;
-  video.playbackRate = 0.75;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) video.pause();
-}
-
 setupShrinkingNav();
 setupBanner();
 setupReveal();
-setupHeroVideo();
