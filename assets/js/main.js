@@ -48,12 +48,22 @@ function setupReveal() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
+          const target = entry.target;
+          observer.unobserve(target);
+          // If the element is already on screen when observe() starts (common on
+          // mobile, where the hero takes up less of the viewport), this callback
+          // fires before the first paint and the hidden -> visible transition
+          // never gets a frame to render, so it just pops in instead of drawing.
+          // Forcing a paint first guarantees the transition actually plays.
+          requestAnimationFrame(() => requestAnimationFrame(() => target.classList.add("is-visible")));
         }
       });
     },
-    { threshold: 0.35 }
+    // Negative bottom margin shrinks the trigger zone to the top ~80% of the
+    // viewport, so content that's already technically on screen at load (common
+    // on mobile, where the hero takes up less relative height) still waits for
+    // an actual scroll toward it instead of firing immediately on page load.
+    { threshold: 0.35, rootMargin: "0px 0px -20% 0px" }
   );
   items.forEach((el) => observer.observe(el));
 }

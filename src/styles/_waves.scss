@@ -6,9 +6,10 @@
 }
 
 .wave--top {
-  margin-bottom: -2px;
+  margin-bottom: -3px; // overlap generously: viewport-unit heights above/below this
+  // seam can round to fractional pixels differently, leaving a hairline gap
 }
 
 .wave--bottom {
-  margin-top: -2px;
+  margin-top: -3px;
 }

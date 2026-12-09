@@ -23,6 +23,11 @@
   height: var(--nav-full);
   transform: translateZ(0); // keeps the bottom border crisp while the height changes
   backface-visibility: hidden;
+  // Border is a shadow (not border-bottom) so it paints as part of the nav's own
+  // layer, flush with its true edge even as JS resizes the nav on scroll. A real
+  // border-bottom + a negative margin on .hero to "tuck under" it could drift by
+  // a pixel and flash a gap of the page background.
+  box-shadow: 0 1.5px 0 0 $charcoal;
 }
 
 .site-nav__brand {

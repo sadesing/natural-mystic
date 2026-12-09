@@ -2,7 +2,6 @@
 
 .hero {
   height: clamp(480px, calc(100svh - var(--nav-full)), 64vw);
-  margin-top: -2px; // tucks the video under the nav border
 
   @media #{$phone} {
     height: min(76svh, 850px);
@@ -25,6 +24,12 @@
   filter: contrast(1.055) saturate(0.86) brightness(0.96) sepia(0.055); // warm, slightly muted grade
 
   @media #{$phone} {
-    object-position: center 50%;
+    // The portrait source clip has the neighboring shop's banner across the top
+    // of frame. The phone hero box is close enough to the clip's own aspect
+    // ratio that object-fit:cover alone barely crops it, so zoom in further,
+    // anchored to the bottom edge, to push that banner out of frame.
+    object-position: center 85%;
+    transform: scale(1.05);
+    transform-origin: center 100%;
   }
 }

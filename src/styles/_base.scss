@@ -5,6 +5,13 @@
   outline-offset: 4px;
 }
 
+// Thin dark outline for display headings, so the chunky Lilita One letterforms
+// hold their shape against busy or lighter backgrounds.
+.heading-outline {
+  -webkit-text-stroke: 1.6px $charcoal;
+  paint-order: stroke fill;
+}
+
 // Respect "reduce motion": animations and transitions finish instantly
 @media (prefers-reduced-motion: reduce) {
   *,
