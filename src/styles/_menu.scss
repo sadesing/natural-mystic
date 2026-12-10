@@ -23,7 +23,9 @@
   isolation: isolate;
 
   @media #{$tablet-up} {
-    width: clamp(150px, 15.4vw, 226px);
+    // Floor kept low so five across still fit (with gaps) on tablets like the
+    // iPad Mini; on desktop the 15.4vw value wins and the size is unchanged.
+    width: clamp(100px, 15.4vw, 226px);
   }
 
   img {
