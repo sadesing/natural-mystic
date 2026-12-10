@@ -49,10 +49,10 @@
 }
 
 // Each photo is sized by visual weight: top, left/right and height inside the square box
-.pick__pic--corn img { inset: 10% 2% 0; width: 96%; height: 90%; }
+.pick__pic--bowl img { inset: 10% 2% 0; width: 96%; height: 90%; }
 .pick__pic--potato img { inset: 12% 10% 0; width: 80%; height: 88%; }
 .pick__pic--juices img { inset: 4% 0 0; width: 100%; height: 96%; }
-.pick__pic--seamoss img { inset: 10% 0 0; width: 100%; height: 90%; }
+.pick__pic--cob img { inset: 16% 0 0; width: 100%; height: 84%; }
 .pick__pic--baked img { inset: 20% 9% 0; width: 82%; height: 80%; }
 
 .pick__name {
@@ -86,7 +86,7 @@
   @media #{$tablet-up} {
     grid-template-columns:
       minmax(0, 215fr) minmax(0, 255fr) minmax(0, 243fr)
-      minmax(0, 172fr) minmax(0, 215fr);
+      minmax(0, 215fr) minmax(0, 215fr);
   }
 
   // Phones: swipe row, hide the scrollbar
